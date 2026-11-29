@@ -16,6 +16,7 @@ export function all(): Entry[] {
 	return [
 		{
 			name: "5e Magic Shop",
+			slug: "5e-magic-shop",
 			description: "Stock a magic shop with priced items, fill a wizard’s spellbook, or work out what a mercenary charges.",
 			website: {
 				name: "Website",
@@ -40,6 +41,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "5th D&D",
+			slug: "5th-dnd",
 			description: "Roll up a shield for the party or find out what goes wrong when a melee attack fumbles.",
 			website: {
 				name: "Website",
@@ -83,6 +85,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "7Tools",
+			slug: "7tools",
 			description: "Create a settlement with shops and residents, or roll a historical event for its past.",
 			website: {
 				name: "Website",
@@ -130,6 +133,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "Ancient Quests",
+			slug: "ancient-quests",
 			description: "Generate a quest, a pile of loot, or a description of a place to explore.",
 			website: {
 				name: "Website",
@@ -144,6 +148,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "Azgaar's Fantasy Map Generator",
+			slug: "azgaars-fantasy-map-generator",
 			description: "Build an editable world map with rivers, settlements, and political borders.",
 			website: {
 				name: "Website",
@@ -155,6 +160,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "Beastlands",
+			slug: "beastlands",
 			availability: "archived",
 			archiveUrl: "https://web.archive.org/web/20231211130603/https://beastlands.com/",
 			description: "This bestiary generator created monsters with descriptions, abilities, and game statistics.",
@@ -173,6 +179,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "Blessed by Nuffle",
+			slug: "blessed-by-nuffle",
 			description: "Find names for Warhammer 40,000 troops and Age of Sigmar characters.",
 			website: {
 				name: "Website",
@@ -191,6 +198,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "ChaosGen",
+			slug: "chaosgen",
 			description: "Name an adventuring party or roll a D&D encounter for its next journey.",
 			website: {
 				name: "Website",
@@ -203,6 +211,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "Chaotic Shiny",
+			slug: "chaotic-shiny",
 			description: "Build a civilization and give its people a holiday to celebrate.",
 			website: {
 				name: "Website",
@@ -217,6 +226,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "Chartopia",
+			slug: "chartopia",
 			description: "Roll on community-made tables or link your own tables together to build a generator.",
 			website: {
 				name: "Website",
@@ -235,6 +245,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "Copper Sanctum",
+			slug: "copper-sanctum",
 			description: "Generate a tavern name, meet its patrons, and see what’s on the menu.",
 			website: {
 				name: "Website",
@@ -252,6 +263,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "D&D 5E Tools by Leugren",
+			slug: "dnd-5e-tools-by-leugren",
 			description: "Describe a building the party enters or roll an event that changes the course of a campaign.",
 			website: {
 				name: "Website",
@@ -284,6 +296,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "D&D Speak",
+			slug: "dnd-speak",
 			description: "Generate a tavern for a night’s rest or a potion for the party to discover.",
 			website: {
 				name: "Website",
@@ -307,6 +320,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "Dareheart's Monstrous Codex",
+			slug: "darehearts-monstrous-codex",
 			description: "Invent a monster for a D&D encounter with a new combination of features and abilities.",
 			website: {
 				name: "Website",
@@ -327,6 +341,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "Darkest of Nights",
+			slug: "darkest-of-nights",
 			availability: "archived",
 			archiveUrl: "https://web.archive.org/web/20220605132606/https://www.darkestofnights.com/gens.php",
 			description: "This collection offered prompts for constellations and subjects for artwork.",
@@ -352,6 +367,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "Dave's Mapper",
+			slug: "daves-mapper",
 			description: "Assemble hand-drawn tiles into a dungeon, village, or spaceship map.",
 			website: {
 				name: "Website",
@@ -376,6 +392,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "Donjon",
+			slug: "donjon",
 			description: "Generate a sci-fi planet or a dungeon map with numbered rooms, monsters, and treasure.",
 			website: {
 				name: "Website",
@@ -400,6 +417,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "Dungen",
+			slug: "dungen",
 			description: "Generate a dungeon map for a virtual tabletop and choose its size, theme, and furnishings.",
 			website: {
 				name: "Website",
@@ -418,6 +436,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "Dungeon Master's Vault",
+			slug: "dungeon-masters-vault",
 			description: "Create a city for the party to visit and a rumor to follow once they arrive.",
 			website: {
 				name: "Website",
@@ -468,6 +487,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "Eigengrau's Generator",
+			slug: "eigengraus-generator",
 			description: "Build a town whose businesses, residents, and relationships fit together.",
 			website: {
 				name: "Website",
@@ -482,6 +502,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "Ennead Games",
+			slug: "ennead-games",
 			description: "Dress a shrine with a distinctive altar or give a spellcaster a string of arcane babble.",
 			website: {
 				name: "Website",
@@ -496,6 +517,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "Eposic",
+			slug: "eposic",
 			availability: "archived",
 			archiveUrl: "https://web.archive.org/web/20240223210301/https://www.trollmystic.com/pub/category/generators/",
 			description: "These generators supplied magical effects and unexpected events to complicate a scene.",
@@ -517,6 +539,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "Everweird",
+			slug: "everweird",
 			description: "Create a town for the party to explore or roll the consequences of a critical miss.",
 			website: {
 				name: "Website",
@@ -531,6 +554,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "Fantasy Calendar",
+			slug: "fantasy-calendar",
 			description: "Design a calendar for your world with its own months, moons, and seasons.",
 			website: {
 				name: "Website",
@@ -547,6 +571,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "Fantasy Name Generators",
+			slug: "fantasy-name-generators",
 			description: "Find names for villains, magic users, and the places they call home.",
 			website: {
 				name: "Website",
@@ -558,6 +583,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "Glumdark",
+			slug: "glumdark",
 			description: "Roll up disturbing artifacts and strange creatures for a dark fantasy game.",
 			website: {
 				name: "Website",
@@ -572,6 +598,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "Gozzy's Maps",
+			slug: "gozzys-maps",
 			description: "Generate dungeon and cave battlemaps for encounters underground.",
 			website: {
 				name: "Website",
@@ -593,6 +620,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "Here Be Taverns",
+			slug: "here-be-taverns",
 			description: "Fill a tavern, meet a new character, or roll an item for the party to find.",
 			website: {
 				name: "Website",
@@ -641,6 +669,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "Hexroll",
+			slug: "hexroll",
 			description: "Generate a hexcrawl sandbox with settlements, dungeons, and encounters keyed to its map.",
 			website: {
 				name: "Website",
@@ -658,6 +687,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "Iron Arachne",
+			slug: "iron-arachne",
 			description: "Create cultures, draw dungeon maps, or roll an Uncharted Worlds character in Vastways, the successor to Iron Arachne.",
 			website: {
 				name: "Website",
@@ -719,6 +749,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "John's Dungeons and Dragons Tools",
+			slug: "johns-dungeons-and-dragons-tools",
 			description: "Dress a dungeon room with details such as an odor in the air or the furnishings of a mage’s chamber.",
 			website: {
 				name: "Website",
@@ -762,6 +793,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "Kassoon's Campaign Generator",
+			slug: "kassoons-campaign-generator",
 			description: "Build a character’s backstory, describe a location, or map a town or dungeon.",
 			website: {
 				name: "Website",
@@ -778,6 +810,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "Lady Tiefling",
+			slug: "lady-tiefling",
 			description: "Roll on loot tables tailored to the creature the party just defeated.",
 			website: {
 				name: "Website",
@@ -813,6 +846,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "LitRPG Adventures",
+			slug: "litrpg-adventures",
 			description: "Use artificial intelligence to generate character backstories, quests, and fantasy locations.",
 			website: {
 				name: "Website",
@@ -841,6 +875,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "Magical Gurll! Generators",
+			slug: "magical-gurll-generators",
 			description: "Create a magical girl, a witch, or a familiar to accompany her.",
 			website: {
 				name: "Website",
@@ -886,6 +921,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "Merry Manticore",
+			slug: "merry-manticore",
 			description: "Use Flux Tome to give a tavern a name, fill out its menu, and decide which rumors its patrons have heard.",
 			website: {
 				name: "Website",
@@ -897,6 +933,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "Mithril and Mages",
+			slug: "mithril-and-mages",
 			availability: "archived",
 			archiveUrl: "https://web.archive.org/web/20240117084426/https://www.mithrilandmages.com/",
 			description: "This collection generated inn and tavern names and monster variants for Labyrinth Lord.",
@@ -910,6 +947,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "Nerdbuilding",
+			slug: "nerdbuilding",
 			description: "Generate a settlement shaped by its terrain, biome, and settlement type.",
 			website: {
 				name: "Website",
@@ -926,6 +964,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "NPC Generator",
+			slug: "npc-generator",
 			description: "Create an NPC with a description, personality traits, ability scores, and a plot hook.",
 			website: {
 				name: "Website",
@@ -937,6 +976,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "O.D.I.N.",
+			slug: "odin",
 			description: "Roll an agent for an O.D.I.N. investigation.",
 			website: {
 				name: "Website",
@@ -950,6 +990,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "Old-School Essentials Generators",
+			slug: "old-school-essentials-generators",
 			description: "Generate a sentient sword or stock a dungeon level with treasure for Old-School Essentials.",
 			website: {
 				name: "Website",
@@ -973,6 +1014,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "Paco's Miscellaneous Stuff",
+			slug: "pacos-miscellaneous-stuff",
 			description: "Roll up characters, monsters, and everyday treasures for Warhammer Fantasy Roleplay.",
 			website: {
 				name: "Website",
@@ -1011,6 +1053,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "Perchance",
+			slug: "perchance",
 			description: "Build a random generator from your own lists or explore generators shared by other creators.",
 			website: {
 				name: "Website",
@@ -1025,6 +1068,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "RandomCreation",
+			slug: "randomcreation",
 			description: "Sketch a five-room dungeon adventure or invent a monster to inhabit it.",
 			website: {
 				name: "Website",
@@ -1046,6 +1090,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "RanGen",
+			slug: "rangen",
 			description: "Roll a character archetype or invent a law that shapes life in your setting.",
 			website: {
 				name: "Website",
@@ -1060,6 +1105,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "Role Playing Tips",
+			slug: "role-playing-tips",
 			description: "Build NPCs three lines at a time or plan an adventure using the five-room dungeon format.",
 			website: {
 				name: "Website",
@@ -1078,6 +1124,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "Roll and Play",
+			slug: "roll-and-play",
 			description: "Use books of random tables to roll NPC names, encounter ideas, and loot.",
 			website: {
 				name: "Website",
@@ -1097,6 +1144,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "Secret Door",
+			slug: "secret-door",
 			description: "Find a name for a dragon or a lizardfolk NPC.",
 			website: {
 				name: "Website",
@@ -1131,6 +1179,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "Serious d6",
+			slug: "serious-d6",
 			description: "Generate a tavern or a shopkeeper with Serious d6’s Storyteller Toolbox.",
 			website: {
 				name: "Website",
@@ -1191,6 +1240,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "Seventh Sanctum",
+			slug: "seventh-sanctum",
 			description: "Invent a supervillain’s theme or a profession for a superhero.",
 			website: {
 				name: "Website",
@@ -1205,6 +1255,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "SFRPG Tools",
+			slug: "sfrpg-tools",
 			description: "Generate a starship for a Starfinder crew or a trap for them to overcome.",
 			website: {
 				name: "Website",
@@ -1232,6 +1283,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "Springhole Random Generators",
+			slug: "springhole-random-generators",
 			description: "Create plants and humanoid species to populate a fictional world.",
 			website: {
 				name: "Website",
@@ -1243,6 +1295,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "Star Wars RPG Shop",
+			slug: "star-wars-rpg-shop",
 			description: "Stock a Star Wars shop with equipment and adjust prices and the chance of rare finds.",
 			website: {
 				name: "Website",
@@ -1259,6 +1312,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "Total Party Kill 5e NPC Generator",
+			slug: "total-party-kill-5e-npc-generator",
 			description: "Roll a nonplayer character for a fifth-edition D&D game.",
 			website: {
 				name: "Website",
@@ -1280,6 +1334,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "Watabou's Generators",
+			slug: "watabous-generators",
 			description: "Draw a one-page dungeon map, a medieval city, or a coastal realm with Perilous Shores.",
 			website: {
 				name: "Website",
@@ -1327,6 +1382,7 @@ export function all(): Entry[] {
 		},
 		{
 			name: "Wintertree",
+			slug: "wintertree",
 			description: "Use TableMaster to write custom random tables and roll their results.",
 			website: {
 				name: "Website",

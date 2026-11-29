@@ -1,6 +1,8 @@
 <script lang="ts">
   import { onMount } from 'svelte';
   import Icon from './lib/Icon.svelte';
+  import SiteFrame from './lib/SiteFrame.svelte';
+  import { providerPath } from './lib/provider';
   import ToolList from './lib/ToolList.svelte';
   import { all } from './lib/entries';
   import { findSites } from './lib/search';
@@ -51,19 +53,7 @@
   $: filtered = !!query.trim() || selected.length > 0;
 </script>
 
-<a class="skip" href="#directory">Skip to directory</a>
-<header class="masthead">
-  <div class="wrap topbar">
-    <a class="brand" href="./" aria-label="RPGGen home">
-      <span class="brand-mark"><Icon name="compass" size={29}/></span>RPGGen
-    </a>
-    <nav aria-label="Main navigation">
-      <a href="#directory">Directory</a>
-      <a href="https://github.com/BenOvermyer/rpggen.dev">GitHub <Icon name="arrow" size={13}/></a>
-    </nav>
-  </div>
-</header>
-
+<SiteFrame>
 <main>
   <section class="hero" aria-labelledby="page-title">
     <div class="wrap hero-inner">
@@ -137,6 +127,7 @@
               <ul class="tags" aria-label="Topics">
                 {#each entry.topics as topic}<li>{topic}</li>{/each}
               </ul>
+              <a class="listing-link" href={providerPath(entry)} aria-label={'Full listing for ' + entry.name}>Full listing</a>
               {#if entry.interview}
                 <a class="interview" href={entry.interview.url} aria-label={'Creator interview about ' + entry.name}>
                   <Icon name="interview" size={13}/> Creator interview
@@ -151,4 +142,4 @@
     </section>
   </div>
 </main>
-<footer><div class="wrap"><span>RPGGen</span> <div>Maintained by <a href="https://benovermyer.com">Ben Overmyer</a></div></div></footer>
+</SiteFrame>

@@ -4,7 +4,8 @@
   import { normalize, searchWords } from './search';
 
   export let entry: Entry;
-  export let query: string;
+  export let query = '';
+  export let complete = false;
 
   const previewSize = 4;
   let expanded = false;
@@ -19,11 +20,11 @@
       .sort((a, b) => b.hits - a.hits)
       .map(match => match.tool)
     : tools;
-  $: visible = expanded ? ordered : ordered.slice(0, previewSize);
+  $: visible = complete || expanded ? ordered : ordered.slice(0, previewSize);
 </script>
 
 {#if tools.length}
-  {#if tools.length > previewSize}
+  {#if !complete && tools.length > previewSize}
     <button class="toggle-tools" aria-expanded={expanded} on:click={() => expanded = !expanded}>
       {expanded ? 'Show fewer tools' : 'Show all ' + tools.length + ' tools'}
     </button>
@@ -32,7 +33,7 @@
     {#each visible as tool}
       <li>
         <a href={entry.availability === 'archived' ? tool.archiveUrl : tool.url}>
-          {tool.name}{entry.availability === 'archived' ? ' (archived)' : ''} <Icon name="arrow" size={13}/>
+          {tool.name}{entry.availability === 'archived' ? ' (archived)' : ''} {#if !complete}<Icon name="arrow" size={13}/>{/if}
         </a>
         {#if tool.archiveUrl && entry.availability !== 'archived'}
           <a href={tool.archiveUrl} aria-label={'Archived copy of ' + tool.name}>(archive)</a>
