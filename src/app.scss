@@ -409,6 +409,18 @@ h3 small {
   row-gap: 0.25rem;
   margin-top: 0.65rem;
 }
+.toggle-tools {
+  margin-top: 0.45rem;
+  padding: 0.25rem 0;
+  border: 0;
+  background: transparent;
+  color: var(--blue);
+  font-weight: 600;
+  cursor: pointer;
+}
+.toggle-tools:hover {
+  text-decoration: underline;
+}
 .tools a {
   font-size: 0.86rem;
   font-weight: 550;

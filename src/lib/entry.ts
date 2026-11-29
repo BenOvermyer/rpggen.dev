@@ -8,6 +8,6 @@ export default interface Entry {
 	archiveUrl?: string;
 	website: Link;
 	interview: null | Link;
-	examples: Link[];
+	tools: Link[];
 	topics: Topic[];
 }

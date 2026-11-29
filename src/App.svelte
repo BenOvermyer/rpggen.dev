@@ -1,6 +1,7 @@
 <script lang="ts">
   import { onMount } from 'svelte';
   import Icon from './lib/Icon.svelte';
+  import ToolList from './lib/ToolList.svelte';
   import { all } from './lib/entries';
   import { findSites } from './lib/search';
   import { shortcuts, topicGroups, type Topic } from './lib/topics';
@@ -131,17 +132,7 @@
             {#if entry.availability === 'archived'}
               <p class="availability">Original tools unavailable.{#if entry.archiveUrl} <a href={entry.archiveUrl}>View archived site</a>{/if}</p>
             {/if}
-            {#if entry.examples.some(link => entry.availability !== 'archived' || link.archiveUrl)}
-              <ul class="tools" aria-label={'Generators from ' + entry.name}>
-                {#each entry.examples as example}
-                  {#if entry.availability !== 'archived'}
-                    <li><a href={example.url}>{example.name} <Icon name="arrow" size={13}/></a></li>
-                  {:else if example.archiveUrl}
-                    <li><a href={example.archiveUrl}>{example.name} (archived) <Icon name="arrow" size={13}/></a></li>
-                  {/if}
-                {/each}
-              </ul>
-            {/if}
+            {#key query}<ToolList {entry} {query}/>{/key}
             <div class="entry-meta">
               <ul class="tags" aria-label="Topics">
                 {#each entry.topics as topic}<li>{topic}</li>{/each}

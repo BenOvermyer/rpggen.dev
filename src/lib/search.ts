@@ -1,7 +1,7 @@
 import type Entry from "./entry";
 import { topicGroups, type Topic } from "./topics";
 
-function normalize(text: string) {
+export function normalize(text: string) {
 	return text
 		.toLowerCase()
 		.replace(/dungeons\s*(?:&|and)\s*dragons|d\s*&\s*d/g, "dnd")
@@ -10,10 +10,14 @@ function normalize(text: string) {
 		.trim();
 }
 
-export function findSites(entries: Entry[], query: string, selected: Topic[]) {
-	const words = normalize(query)
+export function searchWords(query: string) {
+	return normalize(query)
 		.split(" ")
 		.filter((word) => word && !/^generators?$/.test(word));
+}
+
+export function findSites(entries: Entry[], query: string, selected: Topic[]) {
+	const words = searchWords(query);
 	const groups = topicGroups.map((group) =>
 		selected.filter((topic) =>
 			group.topics.some((item: Topic) => item === topic),
@@ -25,7 +29,7 @@ export function findSites(entries: Entry[], query: string, selected: Topic[]) {
 				entry.name,
 				entry.description,
 				...entry.topics,
-				...entry.examples.map((link) => link.name),
+				...entry.tools.map((link) => link.name),
 			].join(" "),
 		);
 		return (
