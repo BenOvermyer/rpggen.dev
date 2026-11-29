@@ -1,3 +1,4 @@
+import { render } from "svelte/server";
 import App from "../src/App.svelte";
 import ProviderPage from "../src/ProviderPage.svelte";
 import { all } from "../src/lib/entries";
@@ -16,14 +17,14 @@ for (const entry of all()) {
 export const providerPaths = [...providers.keys()];
 
 export function renderHome(template) {
-	return template.replace("<!--directory-->", () => App.render().html);
+	return template.replace("<!--directory-->", () => render(App).body);
 }
 
 export function renderProvider(path, stylesheets) {
 	const entry = providers.get(path);
 	if (!entry) return null;
-	const page = ProviderPage.render({ entry, canonical: origin + path, stylesheets });
-	return "<!doctype html>\n" + page.html;
+	const page = render(ProviderPage, { props: { entry, canonical: origin + path, stylesheets } });
+	return "<!doctype html>\n" + page.body;
 }
 
 export function renderSitemap() {

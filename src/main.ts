@@ -1,9 +1,9 @@
 import "./app.scss";
+import { hydrate } from "svelte";
 import App from "./App.svelte";
 
-const app = new App({
-  target: document.getElementById("app"),
-  hydrate: true,
+const app = hydrate(App, {
+  target: document.getElementById("app")!,
 });
 
 export default app;

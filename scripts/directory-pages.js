@@ -43,8 +43,8 @@ export function directoryPages() {
 			const server = await createServer({
 				configFile: false,
 				plugins: [svelte({ prebundleSvelteLibraries: false })],
-				server: { hmr: false },
-				optimizeDeps: { disabled: true },
+				server: { middlewareMode: true, ws: false, watch: null },
+				optimizeDeps: { noDiscovery: true, include: [] },
 			});
 			try {
 				const renderer = await server.ssrLoadModule(rendererModule);
