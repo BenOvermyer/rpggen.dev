@@ -1282,6 +1282,25 @@ export function all(): Entry[] {
 			topics: ["Items", "Encounters", "Sci-fi", "Starfinder"],
 		},
 		{
+			name: "Skyborne Names",
+			website: {
+				name: "Website",
+				url: "https://skybornenames.com/",
+			},
+			interview: null,
+			examples: [
+				{
+					name: "Skyborne name generator",
+					url: "https://skybornenames.com/",
+				},
+				{
+					name: "WoW multi-race names",
+					url: "https://skybornenames.com/wow-names",
+				},
+			],
+			topics: ["fantasy", "names"],
+		},
+		{
 			name: "Springhole Random Generators",
 			slug: "springhole-random-generators",
 			description: "Create plants and humanoid species to populate a fictional world.",
