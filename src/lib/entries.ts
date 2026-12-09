@@ -1633,6 +1633,27 @@ export function all(): Entry[] {
 			topics: ["Characters", "Fantasy", "Shadowdark", "Old School Revival"],
 		},
 		{
+			name: "Skyborne Names",
+			slug: "skyborne-names",
+			description: "Generate fantasy names, including names for different World of Warcraft races.",
+			website: {
+				name: "Website",
+				url: "https://skybornenames.com/",
+			},
+			interview: null,
+			tools: [
+				{
+					name: "Skyborne name generator",
+					url: "https://skybornenames.com/",
+				},
+				{
+					name: "WoW multi-race names",
+					url: "https://skybornenames.com/wow-names",
+				},
+			],
+			topics: ["Names", "Fantasy"],
+		},
+		{
 			name: "Springhole Random Generators",
 			slug: "springhole-random-generators",
 			description: "Create plants and humanoid species to populate a fictional world.",
