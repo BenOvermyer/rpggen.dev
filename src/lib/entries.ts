@@ -709,6 +709,38 @@ export function all(): Entry[] {
 			],
 			topics: ["Settlements", "Locations", "Characters", "Worldbuilding", "Fantasy"],
 		},
+    {
+			name: "FantasyGen",
+			slug: "fantasygen",
+			description: "Describe a place and get an AI-generated world, city, dungeon, or battle map you can refine and export.",
+			website: {
+				name: "Website",
+				url: "https://fantasygen.net/",
+      },
+			interview: null,
+			tools: [
+        { name: "AI fantasy map generator", url: "https://fantasygen.net/" },
+        { name: "Battle map generator", url: "https://fantasygen.net/battle-map-generator" },
+        { name: "World map generator", url: "https://fantasygen.net/world-map-generator" },
+			],
+			topics: ["Maps", "Worldbuilding", "Fantasy"],
+    },
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 		{
 			name: "Glumdark",
 			slug: "glumdark",
