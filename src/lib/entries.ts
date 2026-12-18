@@ -1346,6 +1346,20 @@ export function all(): Entry[] {
 			topics: ["Adventures", "Creatures", "Fantasy"],
 		},
 		{
+            name: "Realmforge",
+            slug: "realmforge",
+            description: "Turn a party level, party size and theme into a runnable 5.5e one-shot with read-aloud text, stat blocks and a battle map.",
+            website: {
+                name: "Website",
+                url: "https://realmforge.cto.site/create",
+            },
+            interview: null,
+            tools: [
+                { name: "One-shot generator", url: "https://realmforge.cto.site/create" },
+            ],
+            topics: ["Adventures", "Dungeons & Dragons 5e", "Fantasy"],
+        },
+    {
 			name: "RanGen",
 			slug: "rangen",
 			description: "Roll a character archetype or invent a law that shapes life in your setting.",
